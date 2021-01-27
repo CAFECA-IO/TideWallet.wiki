@@ -84,7 +84,7 @@
       "name": "Ropsten",
       "coinType": 603,
       "network_id": 3,
-      "publish": true
+      "publish": false
     },
     {
       "blockchain_id": "80003324",
