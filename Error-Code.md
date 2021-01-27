@@ -8,4 +8,4 @@
 - Reserved Code: 06000000 - 06009999
 - Frontend Error: 07000000 - 07009999
 - Reserved Code: 08000000 - 08009999
-- Uncaught Exception or Unknown Error: 09000000 - 09009999
+- Uncaught Exception or Unknown Error: 09000000
