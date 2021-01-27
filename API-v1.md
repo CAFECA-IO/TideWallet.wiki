@@ -1,8 +1,9 @@
-# TideWallet 3.0 API
+# API v1
 ```json
 {
-  "success": "",
-  "code": "",
+  "powerby": "TideWallet API v1.0.0",
+  "success": true,
+  "code": "00000000",
   "message": "Human-readable medium",
   "payload": {}
 }
