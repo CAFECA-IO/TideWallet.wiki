@@ -1,4 +1,12 @@
 # TideWallet 3.0 API
+```json
+{
+  "success": "",
+  "code": "",
+  "message": "Human-readable medium",
+  "payload": {}
+}
+```
 
 ## Basic
 List Support Blockchain
