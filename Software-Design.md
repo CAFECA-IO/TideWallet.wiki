@@ -5,6 +5,7 @@
 - Data Layer
 
 ## UI Layer
+> read business states and listen business event and dispatch business event
 - debug layer
 - interaction layer
 - transition layer
@@ -17,15 +18,18 @@
 - background
 
 ## Business Layer
-### state
-### event
+> trigger persistence action
+### states
+### events
 
-## Persistance Layer
-### TideWalletDart
+## Persistence Layer
+> read/write business states and dispatch business event
+### TideWallet
 - action
 ### TideWalletConnector
 - action
-### 
+### TideWalletCore
+- action
 
 ## Data Layer
 ### DAO
