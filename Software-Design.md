@@ -23,14 +23,17 @@
 ### events
 
 ## Persistence Layer
-> read/write business states and dispatch business event
+> read/write business states and dispatch business event and control 
 ### TideWallet
 - action
 ### TideWalletConnector
 - action
 ### TideWalletCore
 - action
+### Mobile
+- action
 
 ## Data Layer
+> read/write database and read/write api
 ### DAO
 ### Table
