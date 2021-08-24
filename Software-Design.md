@@ -5,6 +5,7 @@
 - Data Layer
 
 ## UI Layer
+- debug layer
 - interaction layer
 - transition layer
 - control layer
