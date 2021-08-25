@@ -23,7 +23,8 @@
 ### events
 
 ## Persistence Layer
-> read/write business states and dispatch business event and control 
+> read/write business states and dispatch business event and control
+Rxdart: create messenger in core/account dart, set listener inside bloc(accoutlistbloc, accountdetailbloc, transactionbloc, trananstiondetailbloc)
 ### TideWallet
 - action
 ### TideWalletConnector
