@@ -14,7 +14,7 @@
   - menu
   - footer
 - main screen
-- prepare screen
+- secondary screen
 - background
 
 ## Business Layer
