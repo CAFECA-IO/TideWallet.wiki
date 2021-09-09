@@ -3,7 +3,7 @@
 
   - To demonstrate the different ways that a user might interact with the TideWallet app. To depicts a high-level overview of the relationship between use cases, actors, and systems.
 
-- Activity Diagram:
+- Activity Diagram of Behavior:
 
   - To portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. we use different Activity Diagrams to explain how the different behavior in TideWallet change states.
 
@@ -18,13 +18,14 @@
       - [1.5h] remote backup credential data
       - [1.5h] switch fiat
 
-- Interaction Diagrams:
+- Sequence Diagrams of Interaction Diagrams:
 
-  - To demonstrate the mechanism of syncing data in TideWallet service
+  - [3h] To describe the message flow in the system, specially the mechanism of syncing data in TideWallet service.   
+  - [3h] Different Transaction Object use in TideWallet
 
-- Diagrams:
+- Structure Diagrams:
 
-  - To 
+  - [3h] To demonstrate the relationship of serviceBase, serviceBaseDecoration, service (account/ transaction)
 
 
 # TideWallet Software Design
