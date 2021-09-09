@@ -1,29 +1,30 @@
 # Diagrams
 - Use Case Diagram:
 
-To demonstrate the different ways that a user might interact with the TideWallet app. To depicts a high-level overview of the relationship between use cases, actors, and systems.
+  - To demonstrate the different ways that a user might interact with the TideWallet app. To depicts a high-level overview of the relationship between use cases, actors, and systems.
 
 - Activity Diagram:
 
-To portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. we use different Activity Diagrams to explain how the different behavior in TideWallet change states.
+  - To portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. we use different Activity Diagrams to explain how the different behavior in TideWallet change states.
 
-  - [6h] user register(new user of TideWallet app)
-    - register with our algorithm
-    - register with mnemonic
-  - [3h] user login
-  - [3h] toggle available token to account list
-  - [3h] transfer funds of each account
-  - [3h] receive funds of each account
-  - [1.5h] remote backup credential data
-  - [1.5h] switch fiat
+  - Different scenarios:
+      - [6h] user register(new user of TideWallet app)
+        - register with our algorithm
+        - register with mnemonic
+      - [3h] user login
+      - [3h] toggle available token to account list
+      - [3h] transfer funds of each account
+      - [3h] receive funds of each account
+      - [1.5h] remote backup credential data
+      - [1.5h] switch fiat
 
-- 
+- Interaction Diagrams:
 
-To demonstrate the mechanism of syncing data in TideWallet service
+  - To demonstrate the mechanism of syncing data in TideWallet service
 
-- 
+- Diagrams:
 
-To 
+  - To 
 
 
 # TideWallet Software Design
