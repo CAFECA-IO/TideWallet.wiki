@@ -3,11 +3,11 @@
 
   - To demonstrate the different ways that a user might interact with the TideWallet app. To depicts a high-level overview of the relationship between use cases, actors, and systems.
 
-- Activity Diagram of Behavior:
+- Activity Diagram of Behavior Diagram:
 
   - To portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. we use different Activity Diagrams to explain how the different behavior in TideWallet change states.
 
-  - Different scenarios:
+  - main behavior:
       - [6h] user register(new user of TideWallet app)
         - register with our algorithm
         - register with mnemonic
@@ -16,16 +16,18 @@
       - [3h] transfer funds of each account
       - [3h] receive funds of each account
       - [1.5h] remote backup credential data
+
+  - (次要行為):
       - [1.5h] switch fiat
 
 - Sequence Diagrams of Interaction Diagrams:
 
   - [3h] To describe the message flow in the system, specially the mechanism of syncing data in TideWallet service.   
-  - [3h] Different Transaction Object use in TideWallet
+  - [3h] ? Different Transaction Object use in TideWallet(DFD)
 
 - Structure Diagrams:
 
-  - [3h] To demonstrate the relationship of serviceBase, serviceBaseDecoration, service (account/ transaction)
+  - [6h] ? To demonstrate the relationship of serviceBase, serviceBaseDecoration, service (account/ transaction)
 
 
 # TideWallet Software Design
