@@ -8,24 +8,24 @@
   - To portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. we use different Activity Diagrams to explain how the different behavior in TideWallet change states.
 
   - main behavior:
-      - [3h][9/9] user register and authenticate
-      - [3h] transfer funds of each account
-      - [3h] receive funds of each account
-      - [3h] remote backup credential data
+      - user register and authenticate
+      - transfer funds of each account
+      - receive funds of each account
+      - remote backup credential data
 
   - (次要行為):
-      - [1.5h] switch fiat
-      - [1.5h] toggle available token to account list
+      - switch fiat
+      - toggle available token to account list
 
 - Sequence Diagrams of Interaction Diagrams:
-  - [3h] create user key
-  - [3h] To describe the message flow in the system, specially the mechanism of syncing data in TideWallet service.   
-  - [3h] ? Different Transaction Object use in TideWallet(DFD)
+  - create user key
+  - Transaction mechanism
+  - mechanism of syncing data in TideWallet service.   
+ 
 
 - Structure Diagrams:
-
-  - [6h] ? To demonstrate the relationship of serviceBase, serviceBaseDecoration, service (account/ transaction)
-
+  - ? To demonstrate the relationship of serviceBase, serviceBaseDecoration, service (account/ transaction)
+  - ? Different Transaction Object use in TideWallet(DFD)
 
 # TideWallet Software Design
 - UI Layer
